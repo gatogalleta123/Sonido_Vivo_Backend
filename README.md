@@ -1,2 +1,2 @@
 # Sonido_Vivo_Backend
-Proyecto de fullstack 2, separado para que solo contenga la API de SpringBoot, se puede encontrar el frontend de React en el otro repositorio con el mismo nombre 
+Proyecto de fullstack 2, separado para que solo contenga la API de SpringBoot, se puede encontrar el frontend de React en el otro repositorio con el mismo nombre. Si quieres ejecutar el backend de forma rápida busca iniciar.bat (o iniciar.sh) en la carpeta de comandos de windows (o macos), déjalo en la carpeta raíz, abre docker destop, detén el servicio de mysql si ya lo tienes instalado y ejecuta el archivo de iniciar para que comienze la instalación y ejecución de la API! n_n
